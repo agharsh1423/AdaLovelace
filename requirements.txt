@@ -1,0 +1,10 @@
+python-dotenv
+requests
+duckduckgo-search
+google-generativeai
+langchain-groq
+langchain-classic
+langchain-community
+langchain-core
+llama-index-core
+llama-index-llms-groq
